@@ -22,10 +22,3 @@ INSERT INTO products (name, price, image) VALUES
 
 SELECT * FROM CART
 
-CREATE TABLE users (
-  id INT AUTO_INCREMENT PRIMARY KEY,
-  fname VARCHAR(50),
-  lname VARCHAR(50),
-  email VARCHAR(100) UNIQUE,
-  password VARCHAR(255)
-);
